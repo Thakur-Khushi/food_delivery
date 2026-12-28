@@ -8,29 +8,31 @@
 <!-- ===== HERO SECTION ===== -->
 <section class="hero">
     <div class="hero-content">
-        <div class="hero-tag">🔥 Hot & Fresh</div>
-        <h1 class="hero-title">Food You Love,<br><span>Delivered Fast</span></h1>
-        <p class="hero-subtitle">From our kitchen to your door in under 30 minutes. Browse hundreds of delicious dishes.</p>
-        <div class="hero-actions">
-            <a href="{% url 'menu' %}" class="btn-primary">Explore Menu →</a>
-            {% if not user.is_authenticated %}
-            <a href="{% url 'register' %}" class="btn-ghost">Sign Up Free</a>
-            {% endif %}
+        <div class="hero-text">
+            <div class="hero-tag">🔥 Hot & Fresh</div>
+            <h1 class="hero-title">Food You Love,<br><span>Delivered Fast</span></h1>
+            <p class="hero-subtitle">Browse the menu, add your favourites to the cart and track your order at every step.</p>
+            <div class="hero-actions">
+                <a href="{% url 'menu' %}" class="btn-primary">Explore Menu →</a>
+                {% if not user.is_authenticated %}
+                <a href="{% url 'register' %}" class="btn-ghost">Sign Up Free</a>
+                {% endif %}
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><strong>20</strong><span>Dishes</span></div>
+                <div class="stat"><strong>6</strong><span>Categories</span></div>
+                <div class="stat"><strong>COD</strong><span>Payment</span></div>
+            </div>
         </div>
-        <div class="hero-stats">
-            <div class="stat"><strong>500+</strong><span>Dishes</span></div>
-            <div class="stat"><strong>30min</strong><span>Avg Delivery</span></div>
-            <div class="stat"><strong>4.8★</strong><span>Rating</span></div>
-        </div>
-    </div>
-    <div class="hero-visual">
-        <div class="hero-emoji-grid">
-            <span class="float-item" style="--delay:0s">🍕</span>
-            <span class="float-item" style="--delay:0.5s">🍔</span>
-            <span class="float-item" style="--delay:1s">🥤</span>
-            <span class="float-item" style="--delay:1.5s">🍛</span>
-            <span class="float-item" style="--delay:0.3s">🍰</span>
-            <span class="float-item" style="--delay:0.8s">🥪</span>
+        <div class="hero-visual">
+            <div class="hero-emoji-grid">
+                <span class="float-item" style="--delay:0s">🍕</span>
+                <span class="float-item" style="--delay:0.5s">🍔</span>
+                <span class="float-item" style="--delay:1s">🥤</span>
+                <span class="float-item" style="--delay:1.5s">🍛</span>
+                <span class="float-item" style="--delay:0.3s">🍰</span>
+                <span class="float-item" style="--delay:0.8s">🥪</span>
+            </div>
         </div>
     </div>
 </section>
@@ -112,8 +114,8 @@
         <div class="why-grid">
             <div class="why-card">
                 <span class="why-icon">⚡</span>
-                <h3>Lightning Fast</h3>
-                <p>30-minute delivery guaranteed or your next order is on us.</p>
+                <h3>Quick Ordering</h3>
+                <p>Add items to your cart without a page reload.</p>
             </div>
             <div class="why-card">
                 <span class="why-icon">🍳</span>
@@ -128,7 +130,7 @@
             <div class="why-card">
                 <span class="why-icon">📍</span>
                 <h3>Order Tracking</h3>
-                <p>Track your order in real-time from kitchen to your door.</p>
+                <p>Follow your order from placed to delivered.</p>
             </div>
         </div>
     </div>

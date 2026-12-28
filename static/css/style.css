@@ -1154,7 +1154,7 @@ h3 { font-size: 1.2rem; }
     .nav-links { display: none; }
     .nav-toggle { display: block; }
     .hero-content { flex-direction: column; }
-    .hero-emoji-grid { display: none; }
+    .hero-visual { display: none; }
     .menu-layout { grid-template-columns: 1fr; }
     .menu-sidebar { position: static; }
     .cart-layout { grid-template-columns: 1fr; }
